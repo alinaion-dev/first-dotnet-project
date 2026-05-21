@@ -16,6 +16,7 @@
 /Users/alinaion/projects/first-dotnet-project/obj/Debug/net10.0/first-dotnet-project.csproj.CoreCompileInputs.cache
 /Users/alinaion/projects/first-dotnet-project/obj/Debug/net10.0/first-dotnet-project.MvcApplicationPartsAssemblyInfo.cs
 /Users/alinaion/projects/first-dotnet-project/obj/Debug/net10.0/first-dotnet-project.MvcApplicationPartsAssemblyInfo.cache
+/Users/alinaion/projects/first-dotnet-project/obj/Debug/net10.0/first-dotnet-project.sourcelink.json
 /Users/alinaion/projects/first-dotnet-project/obj/Debug/net10.0/rjimswa.dswa.cache.json
 /Users/alinaion/projects/first-dotnet-project/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
 /Users/alinaion/projects/first-dotnet-project/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
